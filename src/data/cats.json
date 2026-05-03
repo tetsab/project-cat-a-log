@@ -1,0 +1,423 @@
+[
+  {
+    "id": 1,
+    "name": "Calypso",
+    "age": 2,
+    "breed": "Maine Coon",
+    "nationality": "Brazilian",
+    "size": "Medium",
+    "colors": ["Black", "White", "Gray", "Brown"],
+    "isAdopted": false,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 5.5,
+      "temperament": "Gentle",
+      "energyLevel": "Medium",
+      "goodWithKids": true
+    }
+  },
+  {
+    "id": 2,
+    "name": "Coco",
+    "age": 3,
+    "breed": "Egyptian Mau",
+    "nationality": "Egypt",
+    "size": "Medium",
+    "colors": ["Black"],
+    "isAdopted": false,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 4.2,
+      "temperament": "Active",
+      "energyLevel": "High",
+      "goodWithKids": false
+    }
+  },
+  {
+    "id": 3,
+    "name": "Luna",
+    "age": 1,
+    "breed": "Siamese",
+    "nationality": "Thailand",
+    "size": "Small",
+    "colors": ["Cream", "Brown"],
+    "isAdopted": true,
+    "isVaccinated": true,
+    "isSterilized": false,
+    "isHealthy": true,
+    "isCastrated": false,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 3.0,
+      "temperament": "Vocal",
+      "energyLevel": "High",
+      "goodWithKids": true
+    }
+  },
+  {
+    "id": 4,
+    "name": "Shadow",
+    "age": 4,
+    "breed": "Persian",
+    "nationality": "Iran",
+    "size": "Medium",
+    "colors": ["White"],
+    "isAdopted": false,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 4.8,
+      "temperament": "Calm",
+      "energyLevel": "Low",
+      "goodWithKids": true
+    }
+  },
+  {
+    "id": 5,
+    "name": "Milo",
+    "age": 2,
+    "breed": "British Shorthair",
+    "nationality": "UK",
+    "size": "Medium",
+    "colors": ["Gray"],
+    "isAdopted": true,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 5.0,
+      "temperament": "Independent",
+      "energyLevel": "Low",
+      "goodWithKids": false
+    }
+  },
+  {
+    "id": 6,
+    "name": "Nala",
+    "age": 2,
+    "breed": "Bengal",
+    "nationality": "USA",
+    "size": "Medium",
+    "colors": ["Golden", "Black"],
+    "isAdopted": false,
+    "isVaccinated": true,
+    "isSterilized": false,
+    "isHealthy": true,
+    "isCastrated": false,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 4.5,
+      "temperament": "Playful",
+      "energyLevel": "High",
+      "goodWithKids": true
+    }
+  },
+  {
+    "id": 7,
+    "name": "Oreo",
+    "age": 1,
+    "breed": "Domestic Shorthair",
+    "nationality": "Brazilian",
+    "size": "Small",
+    "colors": ["Black", "White"],
+    "isAdopted": false,
+    "isVaccinated": false,
+    "isSterilized": false,
+    "isHealthy": true,
+    "isCastrated": false,
+    "isDewormed": false,
+    "details": {
+      "weightKg": 3.2,
+      "temperament": "Curious",
+      "energyLevel": "Medium",
+      "goodWithKids": true
+    }
+  },
+  {
+    "id": 8,
+    "name": "Simba",
+    "age": 3,
+    "breed": "Savannah",
+    "nationality": "USA",
+    "size": "Large",
+    "colors": ["Golden", "Black"],
+    "isAdopted": true,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 7.5,
+      "temperament": "Dominant",
+      "energyLevel": "High",
+      "goodWithKids": false
+    }
+  },
+  {
+    "id": 9,
+    "name": "Mochi",
+    "age": 2,
+    "breed": "Scottish Fold",
+    "nationality": "Scotland",
+    "size": "Small",
+    "colors": ["Gray"],
+    "isAdopted": false,
+    "isVaccinated": true,
+    "isSterilized": false,
+    "isHealthy": true,
+    "isCastrated": false,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 3.5,
+      "temperament": "Sweet",
+      "energyLevel": "Low",
+      "goodWithKids": true
+    }
+  },
+  {
+    "id": 10,
+    "name": "Kira",
+    "age": 3,
+    "breed": "Ragdoll",
+    "nationality": "USA",
+    "size": "Large",
+    "colors": ["White", "Brown"],
+    "isAdopted": true,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 6.8,
+      "temperament": "Affectionate",
+      "energyLevel": "Low",
+      "goodWithKids": true
+    }
+  },
+
+  {
+    "id": 11,
+    "name": "Tom",
+    "age": 2,
+    "breed": "Domestic Shorthair",
+    "nationality": "Brazilian",
+    "size": "Medium",
+    "colors": ["Gray", "White"],
+    "isAdopted": false,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 4.3,
+      "temperament": "Lazy",
+      "energyLevel": "Low",
+      "goodWithKids": true
+    }
+  },
+  {
+    "id": 12,
+    "name": "Bella",
+    "age": 3,
+    "breed": "Birman",
+    "nationality": "Myanmar",
+    "size": "Medium",
+    "colors": ["Cream", "White"],
+    "isAdopted": false,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 4.6,
+      "temperament": "Gentle",
+      "energyLevel": "Medium",
+      "goodWithKids": true
+    }
+  },
+  {
+    "id": 13,
+    "name": "Leo",
+    "age": 4,
+    "breed": "Norwegian Forest Cat",
+    "nationality": "Norway",
+    "size": "Large",
+    "colors": ["Black", "Brown"],
+    "isAdopted": true,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 7.2,
+      "temperament": "Independent",
+      "energyLevel": "Medium",
+      "goodWithKids": false
+    }
+  },
+  {
+    "id": 14,
+    "name": "Pixie",
+    "age": 2,
+    "breed": "Sphynx",
+    "nationality": "Canada",
+    "size": "Small",
+    "colors": ["Pink", "Gray"],
+    "isAdopted": false,
+    "isVaccinated": true,
+    "isSterilized": false,
+    "isHealthy": true,
+    "isCastrated": false,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 3.8,
+      "temperament": "Needy",
+      "energyLevel": "High",
+      "goodWithKids": true
+    }
+  },
+  {
+    "id": 15,
+    "name": "Zoe",
+    "age": 3,
+    "breed": "Russian Blue",
+    "nationality": "Russia",
+    "size": "Medium",
+    "colors": ["Gray"],
+    "isAdopted": true,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 4.4,
+      "temperament": "Shy",
+      "energyLevel": "Low",
+      "goodWithKids": false
+    }
+  },
+  {
+    "id": 16,
+    "name": "Ghost",
+    "age": 2,
+    "breed": "Persian",
+    "nationality": "Iran",
+    "size": "Medium",
+    "colors": ["White"],
+    "isAdopted": false,
+    "isVaccinated": false,
+    "isSterilized": false,
+    "isHealthy": false,
+    "isCastrated": false,
+    "isDewormed": false,
+    "details": {
+      "weightKg": 4.9,
+      "temperament": "Fragile",
+      "energyLevel": "Low",
+      "goodWithKids": false
+    }
+  },
+  {
+    "id": 17,
+    "name": "Panda",
+    "age": 2,
+    "breed": "Domestic Shorthair",
+    "nationality": "Brazilian",
+    "size": "Small",
+    "colors": ["Black", "White"],
+    "isAdopted": true,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 3.6,
+      "temperament": "Playful",
+      "energyLevel": "Medium",
+      "goodWithKids": true
+    }
+  },
+  {
+    "id": 18,
+    "name": "Ruby",
+    "age": 2,
+    "breed": "Bengal",
+    "nationality": "USA",
+    "size": "Medium",
+    "colors": ["Golden", "Black"],
+    "isAdopted": false,
+    "isVaccinated": true,
+    "isSterilized": false,
+    "isHealthy": true,
+    "isCastrated": false,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 4.7,
+      "temperament": "Energetic",
+      "energyLevel": "High",
+      "goodWithKids": true
+    }
+  },
+  {
+    "id": 19,
+    "name": "Ash",
+    "age": 4,
+    "breed": "Maine Coon",
+    "nationality": "USA",
+    "size": "Large",
+    "colors": ["Gray", "Black"],
+    "isAdopted": false,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 7.0,
+      "temperament": "Calm",
+      "energyLevel": "Medium",
+      "goodWithKids": true
+    }
+  },
+  {
+    "id": 20,
+    "name": "Loki",
+    "age": 2,
+    "breed": "Domestic Shorthair",
+    "nationality": "Brazilian",
+    "size": "Medium",
+    "colors": ["Black"],
+    "isAdopted": true,
+    "isVaccinated": true,
+    "isSterilized": true,
+    "isHealthy": true,
+    "isCastrated": true,
+    "isDewormed": true,
+    "details": {
+      "weightKg": 4.0,
+      "temperament": "Mischievous",
+      "energyLevel": "Medium",
+      "goodWithKids": false
+    }
+  }
+]

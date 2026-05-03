@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "name": "Siamese",
+        "origin": "Thailand",
+        "description": "The Siamese cat is one of the first distinctly recognized breeds of Asian cat. Derived from the Wichianmat landrace, one of several varieties of cat native to Thailand, the Siamese was named for the country of its origin, which was known as Siam until 1939."
+    },
+    {
+        "id": 2,
+        "name": "Maine Coon",
+        "origin": "United States",
+        "description": "The Maine Coon is one of the largest domesticated breeds of cat. It is characterized by a robust, muscular body, long, thick fur, and a distinctive tufted tail."
+    },
+    {
+        "id": 3,
+        "name": "Persian",
+        "origin": "Iran",
+        "description": "The Persian is a breed of domestic cat native to Iran. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail."
+    },
+    {
+        "id": 4,
+        "name": "Egyptian Mau",
+        "origin": "Egypt",
+        "description": "The Egyptian Mau is a breed of cat native to Egypt. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail."
+    },
+    {
+        "id": 5,
+        "name": "Russian Blue",
+        "origin": "Russia",
+        "description": "The Russian Blue is a breed of cat native to Russia. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail."
+    },
+    {
+        "id": 6,
+        "name": "Sphynx",
+        "origin": "Canada",
+        "description": "The Sphynx is a breed of cat native to Canada. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 7,
+        "name": "Persian",
+        "origin": "Iran",
+        "description": "The Persian is a breed of domestic cat native to Iran. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 8,
+        "name": "Egyptian Mau",
+        "origin": "Egypt",
+        "description": "The Egyptian Mau is a breed of cat native to Egypt. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 9,
+        "name": "Russian Blue",
+        "origin": "Russia",
+        "description": "The Russian Blue is a breed of cat native to Russia. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 10,
+        "name": "Sphynx",
+        "origin": "Canada",
+        "description": "The Sphynx is a breed of cat native to Canada. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 11,
+        "name": "Persian",
+        "origin": "Iran",
+        "description": "The Persian is a breed of domestic cat native to Iran. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 12,
+        "name": "Egyptian Mau",
+        "origin": "Egypt",
+        "description": "The Egyptian Mau is a breed of cat native to Egypt. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 13,
+        "name": "Russian Blue",
+        "origin": "Russia",
+        "description": "The Russian Blue is a breed of cat native to Russia. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 14,
+        "name": "Sphynx",
+        "origin": "Canada",
+        "description": "The Sphynx is a breed of cat native to Canada. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 15,
+        "name": "Persian",
+        "origin": "Iran",
+        "description": "The Persian is a breed of domestic cat native to Iran. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 16,
+        "name": "Egyptian Mau",
+        "origin": "Egypt",
+        "description": "The Egyptian Mau is a breed of cat native to Egypt. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 17,
+        "name": "Russian Blue",
+        "origin": "Russia",
+        "description": "The Russian Blue is a breed of cat native to Russia. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 18,
+        "name": "Sphynx",
+        "origin": "Canada",
+        "description": "The Sphynx is a breed of cat native to Canada. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 19,
+        "name": "Persian",
+        "origin": "Iran",
+        "description": "The Persian is a breed of domestic cat native to Iran. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    },
+    {
+        "id": 20,
+        "name": "Egyptian Mau",
+        "origin": "Egypt",
+        "description": "The Egyptian Mau is a breed of cat native to Egypt. It is a short, slim cat with a round, full head, large ears, a long, slender body, and a short, sharp tail.",
+    }
+]
